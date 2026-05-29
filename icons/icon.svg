@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- Dark background with rounded corners -->
+  <rect width="128" height="128" rx="22" fill="#0f0f0f"/>
+
+  <!-- Folder tab (top-left notch) -->
+  <path d="M18 46 Q18 38 26 38 L50 38 L57 30 L102 30 Q110 30 110 38 L110 38 L110 92 Q110 100 102 100 L26 100 Q18 100 18 92 Z" fill="#FF0000"/>
+
+  <!-- Folder shine — subtle highlight at top -->
+  <path d="M18 46 L18 52 Q18 44 26 44 L110 44 L110 38 Q110 30 102 30 L57 30 L50 38 L26 38 Q18 38 18 46 Z" fill="rgba(255,255,255,0.12)"/>
+
+  <!-- Play triangle (white) — centred in the folder body -->
+  <polygon points="51,58 51,84 83,71" fill="white" opacity="0.95"/>
+</svg>

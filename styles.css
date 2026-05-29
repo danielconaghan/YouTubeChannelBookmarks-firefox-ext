@@ -1,0 +1,221 @@
+/* ── YTSubs Folders — injected sidebar styles ─────────────────────────────── */
+
+.ytsf-wrapper {
+  width: 100%;
+}
+
+/* ── Folder group ─────────────────────────────────────────────────────────── */
+
+.ytsf-folder {
+  width: 100%;
+}
+
+.ytsf-folder-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 16px 0 16px;
+  height: 40px;
+  cursor: pointer;
+  user-select: none;
+  border-radius: 10px;
+  transition: background-color 0.1s ease;
+  box-sizing: border-box;
+}
+
+.ytsf-folder-header:hover {
+  background-color: var(--yt-spec-10-percent-layer, rgba(255,255,255,0.1));
+}
+
+.ytsf-arrow {
+  font-size: 11px;
+  color: var(--yt-spec-text-secondary, #aaa);
+  width: 12px;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.ytsf-folder-name {
+  flex: 1;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--yt-spec-text-primary, #fff);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ytsf-folder-count {
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 12px;
+  color: var(--yt-spec-text-secondary, #aaa);
+  background: var(--yt-spec-badge-chip-background, rgba(255,255,255,0.15));
+  padding: 1px 6px;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+/* ── Channel entries ──────────────────────────────────────────────────────── */
+/* Built from data — mirrors ytd-guide-entry-renderer's visual layout exactly */
+
+/* ── Drag and drop ────────────────────────────────────────────────────────── */
+
+a.ytsf-entry[draggable="true"] {
+  cursor: grab;
+}
+
+a.ytsf-entry[draggable="true"]:active {
+  cursor: grabbing;
+}
+
+a.ytsf-entry.ytsf-dragging {
+  opacity: 0.35;
+}
+
+.ytsf-folder-header.ytsf-drag-over {
+  background-color: var(--yt-spec-10-percent-layer, rgba(255,255,255,0.15));
+  outline: 2px dashed rgba(255, 255, 255, 0.35);
+  outline-offset: -3px;
+}
+
+/* ── Channel entries ──────────────────────────────────────────────────────── */
+
+a.ytsf-entry {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  /* Match YouTube guide entry padding: 16px right, 20px left for the avatar indent */
+  padding: 0 16px 0 20px;
+  height: 40px;
+  text-decoration: none;
+  color: var(--yt-spec-text-primary, #f1f1f1);
+  border-radius: 10px;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  transition: background-color 0.1s ease;
+  box-sizing: border-box;
+  width: 100%;
+  outline: none;
+}
+
+a.ytsf-entry:hover {
+  background-color: var(--yt-spec-10-percent-layer, rgba(255,255,255,0.1));
+}
+
+a.ytsf-entry:focus-visible {
+  background-color: var(--yt-spec-10-percent-layer, rgba(255,255,255,0.1));
+}
+
+a.ytsf-entry img {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  /* Prevent broken-image icon from showing while loading */
+  background: var(--yt-spec-icon-inactive, #717171);
+}
+
+.ytsf-entry-avatar-ph {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--yt-spec-icon-inactive, #717171);
+  flex-shrink: 0;
+}
+
+.ytsf-entry-name {
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  line-height: 1.4;
+}
+
+/* ── Channel page "Add to folder" button ─────────────────────────────────── */
+
+#ytsf-add-btn.ytsf-add-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 16px;
+  height: 36px;
+  margin-left: 8px;
+  border: none;
+  border-radius: 18px;
+  background: var(--yt-spec-10-percent-layer, rgba(255,255,255,0.1));
+  color: var(--yt-spec-text-primary, #fff);
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s ease;
+  vertical-align: middle;
+}
+
+#ytsf-add-btn.ytsf-add-btn:hover {
+  background: var(--yt-spec-10-percent-layer, rgba(255,255,255,0.18));
+}
+
+#ytsf-add-btn.ytsf-add-btn--active {
+  background: var(--yt-spec-call-to-action, #3ea6ff);
+  color: #0f0f0f;
+}
+
+#ytsf-add-btn.ytsf-add-btn--active:hover {
+  background: var(--yt-spec-call-to-action, #65b8ff);
+}
+
+/* ── Folder picker dropdown ───────────────────────────────────────────────── */
+
+#ytsf-picker.ytsf-picker {
+  position: absolute;
+  z-index: 9999;
+  min-width: 180px;
+  padding: 6px 0;
+  border-radius: 12px;
+  background: var(--yt-spec-menu-background, #282828);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+  font-family: "Roboto", "Arial", sans-serif;
+}
+
+.ytsf-picker-item {
+  display: block;
+  width: 100%;
+  padding: 10px 16px;
+  border: none;
+  background: none;
+  color: var(--yt-spec-text-primary, #fff);
+  font-family: inherit;
+  font-size: 14px;
+  text-align: left;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.ytsf-picker-item:hover {
+  background: var(--yt-spec-10-percent-layer, rgba(255,255,255,0.1));
+}
+
+.ytsf-picker-item.active {
+  color: var(--yt-spec-call-to-action, #3ea6ff);
+}
+
+.ytsf-picker-item--remove {
+  color: var(--yt-spec-text-secondary, #aaa);
+}
+
+.ytsf-picker-sep {
+  margin: 6px 0;
+  border: none;
+  border-top: 1px solid var(--yt-spec-10-percent-layer, rgba(255,255,255,0.1));
+}
+
+.ytsf-picker-empty {
+  padding: 10px 16px;
+  color: var(--yt-spec-text-secondary, #aaa);
+  font-size: 13px;
+}
